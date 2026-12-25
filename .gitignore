@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Локальні налаштування та ключі
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.vscode/
+.idea/
+
+# Локальна пам'ять Kappi та журнали
+data/
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+logs/
+recordings/
+Thumbs.db
+.DS_Store
