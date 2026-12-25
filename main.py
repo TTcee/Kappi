@@ -1,5 +1,10 @@
-print("""Kappi на зв’язку
-Версія: 0.1
-Розробник: Володимир""")
+version ="0.2"
+print(f"Kappi is ready\nVersion: {version}")
+name = input("What is your name?\n").strip()
 
-print("Kappi is ready\nVersion: 0.1\nDeveloper: Volodymyr")
+if name == "":
+    name = "Guest"
+
+print(f"Hello {name}!")
+
+print("Glad to see you!\nHow can I help you?")
